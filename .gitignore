@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments and builds
+.venv/
+venv/
+build/
+dist/
+
+# Local application data and secrets
+*.db
+*.sqlite
+*.sqlite3
+.env
+.env.*
+!.env.example
+*.log
+
+# IDE and system files
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# Local fixtures copied from launchers
+fixtures/private/
